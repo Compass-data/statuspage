@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 149,
-    "timeDay": 113,
+    "timeDay": 153,
     "timeWeek": 86,
     "timeMonth": 118,
     "timeYear": 147,
@@ -22,16 +22,16 @@
     "url": "https://accounts.shopify.com/",
     "icon": "https://icons.duckduckgo.com/ip3/accounts.shopify.com.ico",
     "slug": "shopify-accounts",
-    "status": "down",
-    "uptime": "35.29%",
-    "uptimeDay": "44.89%",
-    "uptimeWeek": "62.23%",
-    "uptimeMonth": "56.77%",
+    "status": "up",
+    "uptime": "35.28%",
+    "uptimeDay": "28.21%",
+    "uptimeWeek": "59.02%",
+    "uptimeMonth": "56.13%",
     "uptimeYear": "5.63%",
     "time": 92,
-    "timeDay": 87,
-    "timeWeek": 137,
-    "timeMonth": 162,
+    "timeDay": 143,
+    "timeWeek": 145,
+    "timeMonth": 164,
     "timeYear": 95,
     "dailyMinutesDown": {
       "2026-03-22": 1418,
@@ -397,7 +397,7 @@
       "2026-12-02": 130,
       "2026-12-03": 266,
       "2026-12-04": 526,
-      "2026-12-05": 268
+      "2026-12-05": 998
     }
   }
 ]
