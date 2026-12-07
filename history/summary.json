@@ -24,12 +24,12 @@
     "slug": "shopify-accounts",
     "status": "down",
     "uptime": "35.31%",
-    "uptimeDay": "77.58%",
+    "uptimeDay": "72.56%",
     "uptimeWeek": "64.77%",
-    "uptimeMonth": "58.28%",
+    "uptimeMonth": "58.10%",
     "uptimeYear": "5.91%",
     "time": 92,
-    "timeDay": 157,
+    "timeDay": 121,
     "timeWeek": 128,
     "timeMonth": 158,
     "timeYear": 95,
@@ -397,7 +397,7 @@
       "2026-12-04": 526,
       "2026-12-05": 1037,
       "2026-12-06": 406,
-      "2026-12-07": 155
+      "2026-12-07": 231
     }
   }
 ]
