@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 150,
-    "timeDay": 95,
-    "timeWeek": 190,
-    "timeMonth": 127,
+    "timeDay": 77,
+    "timeWeek": 176,
+    "timeMonth": 126,
     "timeYear": 147,
     "dailyMinutesDown": {}
   },
@@ -24,14 +24,14 @@
     "slug": "shopify-accounts",
     "status": "down",
     "uptime": "35.60%",
-    "uptimeDay": "78.15%",
-    "uptimeWeek": "62.66%",
-    "uptimeMonth": "64.00%",
+    "uptimeDay": "67.87%",
+    "uptimeWeek": "61.19%",
+    "uptimeMonth": "63.90%",
     "uptimeYear": "8.85%",
     "time": 94,
-    "timeDay": 188,
-    "timeWeek": 136,
-    "timeMonth": 147,
+    "timeDay": 120,
+    "timeWeek": 132,
+    "timeMonth": 146,
     "timeYear": 100,
     "dailyMinutesDown": {
       "2026-03-22": 1418,
@@ -396,7 +396,7 @@
       "2026-12-21": 558,
       "2026-12-20": 193,
       "2026-12-22": 314,
-      "2026-12-23": 0
+      "2026-12-23": 148
     }
   }
 ]
